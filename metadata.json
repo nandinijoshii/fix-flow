@@ -1,0 +1,6 @@
+{
+  "name": "fixflow",
+  "description": "A modern, minimal, and interactive mood tracker app with an expressive 3D character, reflection notes, and weekly vibe history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
